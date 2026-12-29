@@ -1,0 +1,122 @@
+[
+  {
+    "id": "wpf.popup-focus",
+    "title": "WPF popup focus",
+    "path": "tests/wpf/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "msi.repair",
+    "title": "Windows Installer transactions",
+    "path": "tests/msi/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "installers.resume",
+    "title": "Chained installation",
+    "path": "tests/installers/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "dotnet-framework.activation",
+    "title": ".NET Framework",
+    "path": "tests/dotnet-framework/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "dotnet.runtime-selection",
+    "title": "Modern .NET",
+    "path": "tests/dotnet/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "winforms.tab-order",
+    "title": "WinForms interoperation",
+    "path": "tests/winforms/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "webview2.first-input",
+    "title": "WebView2",
+    "path": "tests/webview2/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "win32.dialog",
+    "title": "Win32 messages",
+    "path": "tests/win32/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "com.marshal",
+    "title": "COM apartments",
+    "path": "tests/com/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "ole.revoke",
+    "title": "OLE drag and drop",
+    "path": "tests/ole/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "registry.views",
+    "title": "Registry views",
+    "path": "tests/registry/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "services.restart",
+    "title": "Service lifecycle",
+    "path": "tests/services/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "wmi.methods",
+    "title": "WMI queries",
+    "path": "tests/wmi/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "direct3d.instances",
+    "title": "Direct3D 11 and 12",
+    "path": "tests/direct3d/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "opengl.swap",
+    "title": "OpenGL presentation",
+    "path": "tests/opengl/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "gdi.advances",
+    "title": "GDI and text",
+    "path": "tests/gdi/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "windowing.overlap",
+    "title": "Window ownership and presentation",
+    "path": "tests/windowing/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "input.clip",
+    "title": "Mouse and keyboard",
+    "path": "tests/input/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "printing.scale",
+    "title": "Printing and export",
+    "path": "tests/printing/README.md",
+    "status": "planned"
+  },
+  {
+    "id": "database.roundtrip",
+    "title": "ODBC and data access",
+    "path": "tests/database/README.md",
+    "status": "planned"
+  }
+]
