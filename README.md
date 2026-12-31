@@ -1,8 +1,9 @@
+# Winum Compatibility Suite
+
 <p align="center">
   <img src="docs/images/penguin-on-beam.png" alt="Pixel-art penguin in a hard hat drinking wine on a simply supported beam coloured by stress" width="480">
 </p>
 
-# Winum Compatibility Suite
 
 How much of a Windows workflow survives a change of runtime? This project compares **Windows 10 and 11, upstream Wine and [Winum](https://github.com/Harvi654/winum)** using the same inputs and observable results. Wine Staging, Proton and other builds can join a comparison when their environment is recorded.
 
